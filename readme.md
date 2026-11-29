@@ -26,6 +26,7 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 
 ### Update stuff
 
+[YouTube](https://youtu.be/WGyY9aaNFwM?is=rQ5fFVv2GHijfwhH)
 * Change to roling release (edge) - Edit /etc/apk/repostitories
 * Update and upgrade - doas apk upgrade
 * add vim - apk add vim
