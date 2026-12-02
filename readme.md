@@ -37,6 +37,8 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 
 ### Install Bash
 
+[YouTube](https://youtu.be/tY2RKG21UaY?si=QfKnkw0hUmqnJ7iZ)
+
 * doas apk add bash bash-completion
 * edit user name and set the shell to bash - /bin/bash
 
