@@ -44,6 +44,8 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 
 ### Install X.org
 
+[YouTube](https://youtu.be/UIRlslh9GW0)
+
 * Setup udev service - doas setup-devd udev
 * Alpine have a nice script - doas setup-xorg-base
 
