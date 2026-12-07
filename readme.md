@@ -76,8 +76,15 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 
 ### Install a sound server for Magalhaes
 
-* ...
-* ...
-* ...
+* Install Pipewire and wireplumber - apk add pipewire wireplumber
+* As many aplications use pulseaudio install pipewire - pulse - apk add pipewire-pulse
+* Add Pipewire-alsa to suport alsa aplications to - apk add pipewire-alsa
+* Add services Pipewire and Wireplumber to OpenRC
+  * rc-update -U add pipewire xorg
+  * rc-update -U add wireplumber xorg
+* Start the servives in OpenRC
+  * rc-service -U pipewire start
+  * rc-service -U wireplumber start  
+* add /usr/libexec/pipewire-launcher to your ~/.xinitrc.
 
 Take back the fun to computers. Install Linux. Any Linux ;)
