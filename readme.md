@@ -56,7 +56,7 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 * Install base develop tools - doas apk add build-base
 * Install development libs for x11 - doas apk add ncurses libx11-dev libxft-dev libxinerama-dev
 * Clone my ST - git clone https://github.com/dpnpinto/PintoST
-* Install PintoST - cd PintoST && make clean install
+* Install PintoST - cd PintoST && doas make clean install
 
 ### Install SuckLess Bar for Windows Manager (PintoDWMBlocks)
 
