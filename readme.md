@@ -52,6 +52,8 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 
 ### Install SuckLess Terminal (PintoST)
 
+[YouTube](https://youtu.be/UIRlslh9GW0)
+
 * Install git - doas apk add git
 * Instal the font that I use - doas apk add font-jetbraind-mono-nerd
 * Install base develop tools - doas apk add build-base
@@ -61,12 +63,16 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 
 ### Install SuckLess Bar for Windows Manager (PintoDWMBlocks)
 
+[YouTube](https://youtu.be/ZuHRF2fbwkI)
+
 * Clone my DWM Bar - git clone https://github.com/dpnpinto/PintoDWMBlocks
 * Install PintoDWMBlocks - cd PintoDWMBlock && doas make clean install
 * Copy scripts to .confog - makedir ~/.config/scripts && cp ~/PintoDWMBlocks/scrips/* ~/.config/scrips/
 * Change file permitions to execute - chmod 755 ~/.config/scripts/*
   
 ### Install SuckLess Windows Manager (PintoDWM)
+
+[YouTube](https://youtu.be/jlWA0lHCyVc)
 
 * Clone my repositorie of DWM - git clone https://github.com/dpnpinto/PintoDWM
 * Install my PintoDWM - cd PintoDWM && doas make clean install
