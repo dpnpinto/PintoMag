@@ -93,7 +93,7 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 * Compile the source code -cd fbzx/scr && make
 * Install fbzx - cd .. && doas make install
 * Change the .profile to start fbzx in tty2
-* Download a game form [rzxarchive](https://www.rzxarchive.co.uk) - wget http://www.rzxarchive.co.uk/c/chuckie.rzx
+* Download a game from [https://worldofspectrum.net](https://worldofspectrum.net) - wget https://worldofspectrum.net/pub/sinclair/games/c/ChuckieEgg.tzx.zip
 
 ### Install a sound server for Magalhaes
 
