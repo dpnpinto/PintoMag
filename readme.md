@@ -80,6 +80,20 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 * Add keybord map for x - doas apk add setxkbmap
 * Add software that is used in PintoDWM - doas apk add mpv maim rofi badwolf pcmanfm
 
+### As promised, let's install a Spectrum emulator on Magalhães
+
+[Youtube]()
+
+* Clone FBZX from rastersoft [Rastersoft](https://www.rastersoft.com/programas/fbzx.html) - git clone https://gitlab.com/rastersoft/fbzx
+* Install development libs that he use - doas apk add sdl2-dev pulseaudio-dev alsa-lib-dev pkgconf
+  * sdl2-dev - Simple DirectMedia Layer 2
+  * pulseaudio-dev - Pulse Audio Lib for Development
+  * alsa-lib-dev - Alsa Lib for development
+  * pkgconf - Tool that tells your compiler and linker where to find installed libraries (headers and shared objects) and which flags to pass to them.
+* Compile the source code -cd fbzx/scr && make
+* Install fbzx - cd .. && doas maek celan install
+* Change the start x to start fbzx 
+
 ### Install a sound server for Magalhaes
 
 * Install Pipewire and wireplumber - apk add pipewire wireplumber
