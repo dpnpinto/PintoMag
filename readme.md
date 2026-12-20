@@ -92,7 +92,7 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
   * pkgconf - Tool that tells your compiler and linker where to find installed libraries (headers and shared objects) and which flags to pass to them.
 * Compile the source code -cd fbzx/scr && make
 * Install fbzx - cd .. && doas maek celan install
-* Change the start x to start fbzx 
+* Change the .profile to start fbzx in tty2
 
 ### Install a sound server for Magalhaes
 
