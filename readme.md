@@ -91,8 +91,9 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
   * alsa-lib-dev - Alsa Lib for development
   * pkgconf - Tool that tells your compiler and linker where to find installed libraries (headers and shared objects) and which flags to pass to them.
 * Compile the source code -cd fbzx/scr && make
-* Install fbzx - cd .. && doas maek celan install
+* Install fbzx - cd .. && doas make install
 * Change the .profile to start fbzx in tty2
+* Download a game form [rzxarchive](https://www.rzxarchive.co.uk) - wget https://worldofspectrum.org/archive/software/games/chuckie-egg-anf-software
 
 ### Install a sound server for Magalhaes
 
