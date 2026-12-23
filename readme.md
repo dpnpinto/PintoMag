@@ -82,7 +82,7 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 
 ### As promised, let's install a Spectrum emulator on Magalhães
 
-[Youtube]()
+[Youtube](https://youtu.be/ptBDLiD06B0)
 
 * Clone FBZX from rastersoft [Rastersoft](https://www.rastersoft.com/programas/fbzx.html) - git clone https://gitlab.com/rastersoft/fbzx
 * Install development libs that he use - doas apk add sdl2-dev pulseaudio-dev alsa-lib-dev pkgconf
