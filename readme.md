@@ -97,6 +97,10 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 
 ### Install a sound server for Magalhaes
 
+* install and start elogind to have dbus amd XDG variable to user space -
+    * apk add elogind
+    * rc-update add elogind
+    * rc-service elogind start
 * Install Pipewire and wireplumber - apk add pipewire wireplumber
 * As many aplications use pulseaudio install pipewire - pulse - apk add pipewire-pulse
 * Add Pipewire-alsa to suport alsa aplications to - apk add pipewire-alsa
