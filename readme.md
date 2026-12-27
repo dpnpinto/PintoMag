@@ -105,8 +105,8 @@ Let's do it. Do it yourself. Do it with your son. Just do it and have fun.
 * As many aplications use pulseaudio install pipewire - pulse - apk add pipewire-pulse
 * Add Pipewire-alsa to suport alsa aplications to - apk add pipewire-alsa
 * Add services Pipewire and Wireplumber to OpenRC
-  * rc-update -U add pipewire xorg
-  * rc-update -U add wireplumber xorg
+  * rc-update -U add pipewire default
+  * rc-update -U add wireplumber default
 * Start the servives in OpenRC
   * rc-service -U pipewire start
   * rc-service -U wireplumber start  
